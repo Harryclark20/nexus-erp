@@ -78,6 +78,27 @@ export default function DashboardPage() {
         </div>
       </div>
 
+      {/* Quick-stat strip */}
+      <div className="stat-strip">
+        <div className="stat-strip-inner">
+          {[
+            { label: "Conversion Rate", value: "3.8%", dot: "#10B981" },
+            { label: "Avg. Order Value", value: "$71.10", dot: "#6366F1" },
+            { label: "Gross Margin", value: "51.6%", dot: "#06B6D4" },
+            { label: "Repeat Purchase Rate", value: "42%", dot: "#F59E0B" },
+            { label: "Cart Abandonment", value: "27.4%", dot: "#EF4444" },
+            { label: "Active Users Today", value: "1,148", dot: "#8B5CF6" },
+            { label: "Refund Rate", value: "1.2%", dot: "#10B981" },
+            { label: "Customer Sat. Score", value: "4.7 / 5", dot: "#F59E0B" },
+          ].map((chip) => (
+            <div className="stat-chip" key={chip.label}>
+              <div className="stat-chip-dot" style={{ background: chip.dot }} />
+              {chip.label}: <span className="stat-chip-value">{chip.value}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
       {/* KPI Grid */}
       <div className="kpi-grid">
         <div className="kpi-card indigo" id="kpi-revenue">
