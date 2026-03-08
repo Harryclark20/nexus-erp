@@ -1,17 +1,27 @@
 {
-  "name": "scalar-apogee",
+  "name": "nexus-erp",
   "version": "0.1.0",
   "private": true,
+  "description": "Modern Enterprise Resource Planning application built with Next.js 14",
+  "keywords": [
+    "erp",
+    "nextjs",
+    "dashboard",
+    "enterprise",
+    "recharts"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "next lint"
   },
   "dependencies": {
+    "lucide-react": "^0.475.0",
     "next": "16.1.6",
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.1"
   },
   "devDependencies": {
     "@types/node": "^20",
